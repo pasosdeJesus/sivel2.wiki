@@ -162,7 +162,7 @@ rc_cmd $1
 
 Iniciar el servicio con 
 ```
-doas sh /etc/rc.d/sivel2miorg start
+doas sh /etc/rc.d/sivel2miorg -d start
 ```
 Probar que el sitio sea visible de acuerdo a la configuración hecha en nginx.
 
