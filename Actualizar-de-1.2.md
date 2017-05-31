@@ -75,7 +75,7 @@ miorg_prod=#  \i /var/www/resbase/miorg-dump-Wed-migra.sql
 
 Aplicar migraciones para convertir base de datos de 1.2 a 2 (no puede devolverse):
 ```
-RAILS_ENV=production rais db:migrate
+RAILS_ENV=production rails db:migrate
 ```
 
 Si este procedimiento llega a fallar debe examinar errores y arreglar los datos o eventualmente arreglar las migraciones del motor ```sivel2_gen```.
