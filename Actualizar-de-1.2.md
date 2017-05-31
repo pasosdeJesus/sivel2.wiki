@@ -22,6 +22,7 @@ Clonar o copiar SIVeL2 en un directorio usable por el servidor web, por ejemplo
 ```
 cd ~/tmp/
 git clone https://github.com/pasosdeJesus/sivel2
+mv sivel2 sivel2_miorg
 cd /var/www/htdocs/sivel2_miorg
 cp ~/tmp/sivel2/* .
 git pull
