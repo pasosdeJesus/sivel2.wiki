@@ -1,6 +1,6 @@
 ## 1. Deshabilitar edición en la base 1.2
 
-Desde el directorio del sitio (digamos cd sitios/miorg) editar conf.php y antes de ```global $modulos;``` agregar:
+Desde el directorio del sitio (digamos ```sitios/miorg```) editar ```conf.php``` y antes de ```global $modulos;``` agregar:
 ```
 /** Evita edición de casos
  * @global bool $GLOBALS['no_permite_editar']
