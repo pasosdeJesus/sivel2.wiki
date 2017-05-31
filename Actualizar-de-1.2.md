@@ -131,7 +131,11 @@ doas sh /etc/rc.d/nginx -d restart
 
 ## 7. Iniciar unicorn y asegurar arranque junto con el del computador
 
-Copiar bin/u.sh.plantilla y modificar por lo menos:
+Copiar bin/u.sh.plantilla:
+```
+cp bin/u.sh.plantilla bin/u.sh
+```
+Modificar por lo menos el directorio de instalación en una línea como:
 ```
 export DIRAP=/var/www/htdocs/sivel2_miorg/
 ```
