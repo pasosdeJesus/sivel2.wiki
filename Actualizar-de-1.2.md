@@ -27,7 +27,10 @@ cp ~/tmp/sivel2/* .
 git pull
 rm -rf log/*
 ```
-Configurar, por ejemplo si desde el web se verá en miorg/sivel2:
+
+## 4. Configurar ruta en la que se navegará
+
+Por ejemplo si desde el web se verá en ```miorg/sivel2```:
 
 Editar config/initializers/punto_montaje.rb
 ```
@@ -43,9 +46,7 @@ Y al final antes del primer ```mount```, agregar
 ```
   end
 ```
-
 Cambiar los ```mount``` para que en lugar de ```"/"``` digan ```"miorg/sivel2"```
-
 
 Editar ```config/application.rb```
 ```
@@ -70,16 +71,16 @@ RAILS_ENV=production rails db:create
 RAILS_ENV=production rails dbconsole
 ...
 miorg_prod=#  \i /var/www/resbase/miorg-dump-Wed-migra.sql
-
 ```
+
 Aplicar migraciones para convertir base de datos de 1.2 a 2 (no puede devolverse):
 ```
 RAILS_ENV=production rais db:migrate
 ```
 
-Si este procedimiento llega a fallar debe examinar errores y arreglar los datos o eventualmente arreglar migraciones de sivel2_gen.
+Si este procedimiento llega a fallar debe examinar errores y arreglar los datos o eventualmente arreglar las migraciones del motor ```sivel2_gen```.
 
-## 5. Configurar unicorn y nginx
+## 5. Configurar ```unicorn``` y ```nginx```
 
 Elegir un puerto único para el socket de unicorn que manejará la aplicación y establecerlo en ```config/unicorn.conf.minimal.rb``` 
 
