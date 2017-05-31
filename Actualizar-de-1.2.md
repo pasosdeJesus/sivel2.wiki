@@ -168,5 +168,5 @@ Probar que el sitio sea visible de acuerdo a la configuración hecha en nginx.
 
 Asegurar arranque junto con el del equipo con:
 ```
-rcctl 
+rcctl enable sivel2miorg
 ```
