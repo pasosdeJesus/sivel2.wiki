@@ -53,7 +53,7 @@ Editar ```config/application.rb```
 config.relative_url_root = "/miorg/sivel2"
 ```
 
-## 4. Prepara nuevas bases de datos (desarrollo, pruebas y producción)
+## 5. Prepara nuevas bases de datos (desarrollo, pruebas y producción)
 
 Configurar nombres, usuario y clave de base de datos en ```config/database.yml"
 
@@ -80,7 +80,7 @@ RAILS_ENV=production rais db:migrate
 
 Si este procedimiento llega a fallar debe examinar errores y arreglar los datos o eventualmente arreglar las migraciones del motor ```sivel2_gen```.
 
-## 5. Configurar ```unicorn``` y ```nginx```
+## 6. Configurar ```unicorn``` y ```nginx```
 
 Elegir un puerto único para el socket de unicorn que manejará la aplicación y establecerlo en ```config/unicorn.conf.minimal.rb``` 
 
@@ -129,7 +129,7 @@ Reiniciar nginx con:
 doas sh /etc/rc.d/nginx -d restart
 ```
 
-## 6. Iniciar unicorn y asegurar arranque junto con el del computador
+## 7. Iniciar unicorn y asegurar arranque junto con el del computador
 
 Copiar bin/u.sh.plantilla y modificar por lo menos:
 ```
