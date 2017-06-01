@@ -135,16 +135,12 @@ Copiar bin/u.sh.plantilla:
 ```
 cp bin/u.sh.plantilla bin/u.sh
 ```
-Modificar por lo menos el directorio de instalación en una línea como:
-```
-export DIRAP=/var/www/htdocs/sivel2_miorg/
-```
 
 Crear un archivo de ordenes para el arranque por ejemplo ```/etc/rc.d/sivel2miorg``` con algo como (cambiar miusuario por el usuario con el que arrancará unicorn, así como la llave de SECRET_KEY_BASE y como la ruta del sistema):
 ```
 #!/bin/sh
 servicio="USUARIO_AP=miusuario DIRAP=/var/www/htdocs/sivel2_miorg SECRET_KEY_BASE=ef47b44c7aa973b369592de28c1a7f5dd847cab1da17c149a0f099a7e4c79f278bbdf0c1ee6ef0118a48c1432a8765f4d0afc118b6ff061926
-bcac163b1ec795 /var/www/htdocs/sivel2_miorg/bin/u.sh"
+bcac163b1ec795 ${DIRAP}/bin/u.sh"
 
 . /etc/rc.d/rc.subr
 
