@@ -2,7 +2,7 @@ SIVeL2 opera sobre 3 motores que proveen cada uno parte de la base de datos y pa
 
     sivel2
       |
-   |----|------------|
-  sip heb412_gen sivel2_gen
+    |----|------------|
+    sip heb412_gen sivel2_gen
 
 https://github.com/pasosdeJesus/sip/wiki
