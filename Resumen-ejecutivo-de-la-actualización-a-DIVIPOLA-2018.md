@@ -19,12 +19,12 @@ Se corrigieron los errores detectados en la actualización que incluimos en SIVe
 | 54001 | CÚCUTA          | SAN JOSÉ DE CÚCUTA  | SAN JOSÉ DE CÚCUTA |
 
 * A nivel de centros poblados:
-** Se deshabilitaron 2584 (que hasta donde hemos verificado estaban en DIVIPOLAs de años anteriores)
-** Se volvieron a habilitar 131 con exactamente el mismo código y nombre de otros que estuvieron en DIVIPOLAs anteriores y que habían sido sacados en DIVIPOLAS posteriores
-** Se volvieron a habilitar 69 con el mismo código de DIVIPOLAs anteriores pero nombre levemente cambiado en DIVIPOLAs posteriores
-** Se agregaron 1209 centros poblados con códigos nuevos
-** Se corrigieron tipos de 1092 centros poblados 
-** Se corrigieron nombres de 370 centros poblados que no cambiaron codificación para dejarlos como en el DIVIPOLA 2018 (excepto que sin los errores detectados) y los siguientes que se dejaron diferentes para facilitar identificación a usuarios:
+  * Se deshabilitaron 2584 (que hasta donde hemos verificado estaban en DIVIPOLAs de años anteriores)
+  * Se volvieron a habilitar 131 con exactamente el mismo código y nombre de otros que estuvieron en DIVIPOLAs anteriores y que habían sido sacados en DIVIPOLAS posteriores
+  * Se volvieron a habilitar 69 con el mismo código de DIVIPOLAs anteriores pero nombre levemente cambiado en DIVIPOLAs posteriores
+  * Se agregaron 1209 centros poblados con códigos nuevos
+  * Se corrigieron tipos de 1092 centros poblados 
+  * Se corrigieron nombres de 370 centros poblados que no cambiaron codificación para dejarlos como en el DIVIPOLA 2018 (excepto que sin los errores detectados) y los siguientes que se dejaron diferentes para facilitar identificación a usuarios:
 
 |Código  	|Nombre DIVIPOLA 2018	|Nombre SIVeL 2.0b9|
 |---------------|-----------------------|------------------|
@@ -86,8 +86,8 @@ Se corrigieron los errores detectados en la actualización que incluimos en SIVe
 |94885000	|GALILEA	|GALILEA (LA GUADALUPE)|
 |97777000	|PUERTO SOLANO (PAPUNAHUA)	|PUERTO SOLANO (PAPUNAHUA; MORICHAL)|
 
-** Quedaron 8016 centros poblados habilitados y 5356 deshabilitados (históricos).
-** De los 8016 centros poblados habilitados, 5317 no tuvieon cambios y 2699 son nuevos o fueron modificados.
+  * Quedaron 8016 centros poblados habilitados y 5356 deshabilitados (históricos).
+  * De los 8016 centros poblados habilitados, 5317 no tuvieon cambios y 2699 son nuevos o fueron modificados.
 
 El proceso tecnológico para el cambio se describe en detalle en: https://github.com/pasosdeJesus/sip/wiki/Actualizaci%C3%B3n-a-Divipola-2018
 
