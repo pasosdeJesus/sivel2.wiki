@@ -25,6 +25,7 @@ Se corrigieron los errores detectados en la actualización que incluimos en SIVe
 ** Se agregaron 1209 centros poblados con códigos nuevos
 ** Se corrigieron tipos de 1092 centros poblados 
 ** Se corrigieron nombres de 370 centros poblados que no cambiaron codificación para dejarlos como en el DIVIPOLA 2018 (excepto que sin los errores detectados) y los siguientes que se dejaron diferentes para facilitar identificación a usuarios:
+
 |Código  	|Nombre DIVIPOLA 2018	|Nombre SIVeL 2.0b9|
 |---------------|-----------------------|------------------|
 |05042002	|LAURELES	|LAURELES (GUASABRA)|
