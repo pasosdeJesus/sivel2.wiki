@@ -24,7 +24,7 @@ Se corrigieron los errores detectados en la actualización que incluimos en SIVe
   * Se volvieron a habilitar 69 con el mismo código de DIVIPOLAs anteriores pero nombre levemente cambiado en DIVIPOLAs posteriores
   * Se agregaron 1209 centros poblados con códigos nuevos
   * Se corrigieron tipos de 1092 centros poblados 
-  * Se corrigieron nombres de 370 centros poblados que no cambiaron codificación para dejarlos como en el DIVIPOLA 2018  y los siguientes que se dejaron diferentes para corregir errores evidentes o para facilitar identificación a usuarios en casos de cambios de nombre sustancial (dejando el nombre anterior entre paréntesis):
+  * Se corrigieron nombres de 370 centros poblados que no cambiaron codificación para dejarlos como en el DIVIPOLA 2018  excepto los siguientes 57 que se dejaron diferentes para corregir errores evidentes o para facilitar identificación a usuarios en casos de cambios de nombre sustancial (dejando el nombre anterior entre paréntesis):
 
 |Código  	|Nombre DIVIPOLA 2018	|Nombre SIVeL 2.0b9|
 |---------------|-----------------------|------------------|
