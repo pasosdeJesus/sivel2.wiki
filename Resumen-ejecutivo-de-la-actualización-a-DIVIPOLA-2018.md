@@ -5,9 +5,9 @@ Entre errores de digitación en nombres y en tipos de centros poblados detectamo
 También estamos preguntando por el uso de paréntesis y guiones en diversos nombres de centros poblados y municipios: https://twitter.com/pasosdeJesus/status/1112935093671268353
 Y mientras obtenemos respuesta estamos suponiendo que la convención para paréntesis es presentar nombres antiguos y que los guiones presentan nombres alternos pero actuales.
 
-Se corrigieron los errores detectados en la actualización que incluimos en SIVeL (por ejemplo tilde para Quindío) y se hicieron muchisimos cambios (pues el DIVIPOLA que usabamos se basaba especialmente en el de 2012 con algunas actualizaciones de 2015):
-* No hubo cambios a nivel de los 33 departamentos
-* A nivel de los 1122 municipios no hubo cambios en la codificación pero si en el nombre de 6. En 2 casos dejamos nombres diferentes a los del DIVIPOLA para facilitar identificación a usuarios:
+Se corrigieron los errores detectados en la actualización que incluimos en SIVeL y se hicieron más de 5000 cambios (pues el DIVIPOLA que usabamos se basaba especialmente en el de 2012 con algunas actualizaciones de 2015):
+* No hubo cambios a nivel de los 33 departamentos (excepto tilde para Quindío)
+* A nivel de los 1122 municipios no hubo cambios en la codificación pero si en el nombre de 6. En 2 casos dejamos nombres diferentes a los del DIVIPOLA 2018 para facilitar identificación a usuarios:
 
 |código |    sivel 2.0b8  |      divipola 2018  | sivel 2.0b9 |
 |-------|-----------------|---------------------|----------|
@@ -21,10 +21,10 @@ Se corrigieron los errores detectados en la actualización que incluimos en SIVe
 * A nivel de centros poblados:
 ** Se deshabilitaron 2584 (que hasta donde hemos verificado estaban en DIVIPOLAs de años anteriores)
 ** Se volvieron a habilitar 131 con exactamente el mismo código y nombre de otros que estuvieron en DIVIPOLAs anteriores y que habían sido sacados en DIVIPOLAS posteriores
-** Se volvieron a habilitar 69 con el mismo código de DIVIPOLAs pero nombre levemente cambiado posteriormente
+** Se volvieron a habilitar 69 con el mismo código de DIVIPOLAs anteriores pero nombre levemente cambiado en DIVIPOLAs posteriores
 ** Se agregaron 1209 centros poblados con códigos nuevos
-** Se corrigió el tipo de 1092 centros poblados 
-** Se corrigió el nombre de 370 centros poblados para dejarlos como en el DIVIPOLA 2018 (excepto que sin los errores detectados) y los siguientes que se dejaron diferentes para facilitar identificación a usuarios:
+** Se corrigieron tipos de 1092 centros poblados 
+** Se corrigieron nombres de 370 centros poblados que no cambiaron codificación para dejarlos como en el DIVIPOLA 2018 (excepto que sin los errores detectados) y los siguientes que se dejaron diferentes para facilitar identificación a usuarios:
 |Código  	|Nombre DIVIPOLA 2018	|Nombre SIVeL 2.0b9|
 |---------------|-----------------------|------------------|
 |05042002	|LAURELES	|LAURELES (GUASABRA)|
@@ -85,6 +85,8 @@ Se corrigieron los errores detectados en la actualización que incluimos en SIVe
 |94885000	|GALILEA	|GALILEA (LA GUADALUPE)|
 |97777000	|PUERTO SOLANO (PAPUNAHUA)	|PUERTO SOLANO (PAPUNAHUA; MORICHAL)|
 
+** Quedaron 8016 centros poblados habilitados y 5356 deshabilitados (históricos).
+** De los 8016 centros poblados habilitados, 5317 no tuvieon cambios y 2699 son nuevos o fueron modificados.
 
 El proceso tecnológico para el cambio se describe en detalle en: https://github.com/pasosdeJesus/sip/wiki/Actualizaci%C3%B3n-a-Divipola-2018
 
