@@ -87,7 +87,7 @@ Se corrigieron los errores detectados en la actualización que incluimos en SIVe
 |97777000	|PUERTO SOLANO (PAPUNAHUA)	|PUERTO SOLANO (PAPUNAHUA; MORICHAL)|
 
   * Quedaron 8016 centros poblados habilitados y 5356 deshabilitados (históricos).
-  * De los 8016 centros poblados habilitados, 5317 no tuvieon cambios y 2699 son nuevos o fueron modificados.
+  * De los 8016 centros poblados habilitados, 5317 no tuvieron cambios y 2699 son nuevos o fueron modificados.
 
 El proceso tecnológico para el cambio se describe en detalle en: https://github.com/pasosdeJesus/sip/wiki/Actualizaci%C3%B3n-a-Divipola-2018
 
