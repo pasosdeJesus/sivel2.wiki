@@ -1,13 +1,90 @@
 La actualización a DIVIPOLA 2018 fue compleja.
 
-Entre errores de digitación en nombres y en tipos de centros poblados se detectaron 138 que ya se reportaron al DANE mediante Twitter: https://twitter.com/pasosdeJesus/status/1112934788183310336
+Entre errores de digitación en nombres y en tipos de centros poblados detectamos 138 que ya se reportaron al DANE mediante Twitter: https://twitter.com/pasosdeJesus/status/1112934788183310336
+
 También estamos preguntando por el uso de paréntesis y guiones en diversos nombres de centros poblados y municipios: https://twitter.com/pasosdeJesus/status/1112935093671268353
+Y mientras tanto estamos suponiendo que la convención para paréntesis es presentar nombres antiguos y que los guiones presentan nombres alternos pero actuales.
 
-Estamos suponiendo que la convención para paréntesis es presentar nombres antiguos y que los guiones presentan nombres alternos pero actuales.
-
-Se corrigieron los errores detectados en la actualización que incluimos en SIVeL (incluyendo tilde para Quindío entre otras) y se hicieron muchisimos cambios (pues el DIVIPOLA que usabamos se basaba especialmente en el de 2012 con algunas actualizaciones de 2015):
+Se corrigieron los errores detectados en la actualización que incluimos en SIVeL (por ejemplo tilde para Quindío) y se hicieron muchisimos cambios (pues el DIVIPOLA que usabamos se basaba especialmente en el de 2012 con algunas actualizaciones de 2015):
 * No hubo cambios a nivel de los 33 departamentos
-* A nivel de los 
+* A nivel de los 1122 municipios no hubo cambios en la codificación pero si en el nombre de 6. En 2 casos dejamos nombres diferentes a los del DIVIPOLA para facilitar identificación a usuarios:
+
+|código |    sivel 2.0b8  |      divipola 2018  | sivel 2.0b9 |
+|-------|-----------------|---------------------|----------|
+| 73055 | ARMERO GUAYABAL | ARMERO              | ARMERO (ARMERO GUAYABAL) |
+| 97777 | PAPUNAUA        | PAPUNAHUA           | PAPUNAHUA | 
+| 52203 | COLON (GENOVA)  | COLÓN               | COLÓN |
+| 13468 | MOMPÓS          | SANTA CRUZ DE MOMPÓX| SANTA CRUZ DE MOMPÓX (MOMPÓS) |
+| 19548 | PIENDAMÓ        | PIENDAMÓ - TUNÍA    | PIENDAMÓ - TUNÍA | 
+| 54001 | CÚCUTA          | SAN JOSÉ DE CÚCUTA  | SAN JOSÉ DE CÚCUTA |
+
+* A nivel de centros poblados:
+** Se deshabilitaron 2584 (que hasta donde hemos verificado estaban en DIVIPOLAs de años anteriores)
+** Se volvieron a habilitar 131 con exactamente el mismo código y nombre de otros que estuvieron en DIVIPOLAs anteriores y que habían sido sacados en DIVIPOLAS posteriores
+** Se volvieron a habilitar 69 con el mismo código de DIVIPOLAs pero nombre levemente cambiado posteriormente
+** Se agregaron 1209 centros poblados con códigos nuevos
+** Se corrigió el tipo de 1092 centros poblados 
+** Se corrigió el nombre de 370 centros poblados para dejarlos como en el DIVIPOLA 2018 (excepto que sin los errores detectados) y los siguientes que se dejaron diferentes para facilitar identificación a usuarios:
+|Código  	|Nombre DIVIPOLA 2018	|Nombre SIVeL 2.0b9|
+|---------------|-----------------------|------------------|
+|05042002	|LAURELES	|LAURELES (GUASABRA)|
+|05129001	|EL CANO	|EL CAÑO|
+|05376005	|SAN NICOLÁS	|SAN NICOLÁS (VUELTECITAS)|
+|05615017	|LA MOSCA	|LA MOSCA (LA PLAYA)|
+|05837009	|BOCAS DEL RIO ATRATO	|BOCAS DEL RíO ATRATO|
+|05893000	|YONDÓ	|YONDÓ (CASABE)|
+|13468000	|SANTA CRUZ DE MOMPÓX, DISTRITO ESPECIAL, TURÍSTICO, CULTURAL E HISTÓRICO	|SANTA CRUZ DE MOMPÓX, DISTRITO ESPECIAL, TURÍSTICO, CULTURAL E HISTÓRICO (MOMPÓS)|
+|91001026	|COMUNIDAD IMDIGENA PUERTO TRIUNFO|
+|05040002	|LIBERIA	|LIBERIA (CHARCON)|
+|05120010	|PIAMONTE	|PIAMONTE (SAN RAFAEL)|
+|05234004	|SAN JOSÉ DE URAMA	|SAN JOSÉ DE URAMA (URAMAGRANDE)|
+|05376005	|SAN NICOLÁS	|SAN NICOLÁS (VUELTECITAS)|
+|05483001	|PUERTO VENUS	|PUERTO VENUS (SAMANÁ)|
+|15232000	|SAN PEDRO DE IGUAQUE	|SAN PEDRO DE IGUAQUE (CHÍQUIZA)|
+|15232001	|CHÍQUIZA	|CHÍQUIZA (SAN PEDRO DE IGUAQUE)|
+|17013010	|EDEN	|EDÉN|
+|19256029	|FONDAS	|FONDAS (VILLA AL MAR)|
+|20570003	|NUEVO COLON	|NUEVO COLÓN (PALMARITO)|
+|25126004	|RIO GRANDE	|RÍO GRANDE (BARRO BLANCO)|
+|25126006	|LOS SERENEOS	|LOS SERENEOS (CHUNTAME)|
+|25817008	|ANTONIA SANTOS	|ANTONIA SATNOS (LA ESTACIÓN)|
+|27025031	|PUERTO MARTÍNEZ	|PUERTO MARTÍNEZ (BAGRERA)|
+|41551005	|REGUEROS	|REGUEROS (PRADOS DEL NORTE)|
+|47555021	|CINCO Y SEIS	|CINCO y SEIS (EL BAJO)|
+|50150002	|PUEBLO VIEJO	|PUEBLO VIEJO (ARENALES)|
+|52240003	|CANO ALTO	|CAÑO ALTO|
+|52250003	|SAN PEDRO	|SAN PEDRO (BOLÍVAR)|
+|54223004	|TIERRA GRATA	|TIERRA GRATA (ROMÁN)|
+|54250001	|BELLA VISTA	|BELLA VISTA (NUEVA GRANADA)|
+|54670004	|VISTA HERMOSA	|VISTA HERMOSA (EL ESPEJO)|
+|70678006	|LOS ÁNGELES	|LOS ÁNGELES (CORRAL VIEJO)|
+|76275024	|EL INGENIO	|EL INGENIO (TARRAGONA PARTE ALTA)|
+|76823008	|LA QUIEBRA	|LA QUIEBRA (VENTAQUEMADA)|
+|91001001	|COMUNIDAD INDIGENA SANTA SOFIA	|COMUNIDAD INDÍGENA SANTA SOFIA|
+|91001002	|COMUNIDAD INDIGENA NAZARETH	|COMUNIDAD INDÍGENA NAZARETH|
+|91001005	|COMUNIDAD INDIGENA TIKUNA DE ARARA	|COMUNIDAD INDÍGENA TIKUNA DE ARARA|
+|91001007	|COMUNIDAD INDIGENA SAN MARTÍN DE AMACAYACÚ	|COMUNIDAD INDÍGENA SAN MARTÍN DE AMACAYACÚ|
+|91001009	|COMUNIDAD INDIGENA ZARAGOZA	|COMUNIDAD INDÍGENA ZARAGOZA|
+|91001011	|COMUNIDAD INDIGENA EL PROGRESO	|COMUNIDAD INDíGENA EL PROGRESO|
+|91001012	|COMUNIDAD INDIGENA EL VERGEL	|COMUNIDAD INDÍGENA EL VERGEL|
+|91001013	|COMUNIDAD INDIGENA PATIO DE CIENCIA DULCE KM 11	|COMUNIDAD INDIGENA PATIO DE CIENCIA DULCE KM 11|
+|91001015	|COMUNIDAD INDIGENA LA LIBERTAD	|COMUNIDAD INDÍGENA LA LIBERTAD|
+|91001016	|COMUNIDAD INDIGENA LA MILAGROSA	|COMUNIDAD INDÍGENA LA MILAGROSA|
+|91001017	|COMUNIDAD INDIGENA SECTOR LA PLAYA	|COMUNIDAD INDÍGENA SECTOR LA PLAYA|
+|91001018	|COMUNIDAD INDIGENA MALOKA YAGUAS	|COMUNIDAD INDÍGENA MALOKA YAGUAS|
+|91001019	|COMUNIDAD INDIGENA LOMA LINDA	|COMUNIDAD INDÍGENA LOMA LINDA|
+|91001020	|COMUNIDAD INDIGENA MACEDONIA	|COMUNIDAD INDÍGENA MACEDONIA|
+|91001021	|COMUNIDAD INDIGENA MOCAGUA	|COMUNIDAD INDÍGENA MOCAGUA|
+|91001022	|COMUNIDAD INDIGENA JUSSY MONILLA AMENA	|COMUNIDAD INDÍGENA JUSSY MONILLA AMENA|
+|91001023	|ASENTAMIENTO HUMANO TAKANA KM 11	|ASENTAMIENTO HUMANO TAKANA KM 11 (MULTIÉTNICA)|
+|91001024	|COMUNIDAD INDIGENA NUEVO JARDIN	|COMUNIDAD INDÍGENA NUEVO JARDIN 91001025	|COMUNIDAD INDIGENA PALMERAS	|COMUNIDAD INDÍGENA PALMERAS|
+|91001026	|COMUNIDAD IMDIGENA PUERTO TRIUNFO	|COMUNIDAD INDÍGENA PUERTO TRIUNFO|
+|91001027	|COMUNIDAD INDIGENA ISLA DE RONDA	|COMUNIDAD INDÍGENA ISLA DE RONDA|
+|91001028	|COMUNIDAD INDIGENA SAN ANTONIO DE LOS LAGOS	|COMUNIDAD INDÍGENA SAN ANTONIO DE LOS LAGOS|
+|94001009	|RESGUARDO CACAHUAL RIO ATABAPO	|RESGUARDO CACAHUAL RIO ATABAPO (CHAQUITA)|
+|94885000	|GALILEA	|GALILEA (LA GUADALUPE)|
+|97777000	|PUERTO SOLANO (PAPUNAHUA)	|PUERTO SOLANO (PAPUNAHUA; MORICHAL)|
+
 
 El proceso tecnológico para el cambio se describe en detalle en: https://github.com/pasosdeJesus/sip/wiki/Actualizaci%C3%B3n-a-Divipola-2018
 
