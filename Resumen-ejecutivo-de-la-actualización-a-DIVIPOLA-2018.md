@@ -9,8 +9,8 @@ Se corrigieron los errores detectados en la actualización que incluimos en SIVe
 * No hubo cambios a nivel de los 33 departamentos (excepto tilde para Quindío)
 * A nivel de los 1122 municipios no hubo cambios en la codificación pero si en el nombre de 6. En 2 casos dejamos nombres diferentes a los del DIVIPOLA 2018 para facilitar identificación a usuarios:
 
-|código |    sivel 2.0b8  |      divipola 2018  | sivel 2.0b9 |
-|-------|-----------------|---------------------|----------|
+|Código |    SIVeL 2.0b8  |      DIVIPOLA 2018  | SIVeL 2.0b9 |
+|-------|-----------------|---------------------|-------------|
 | 73055 | ARMERO GUAYABAL | ARMERO              | ARMERO (ARMERO GUAYABAL) |
 | 97777 | PAPUNAUA        | PAPUNAHUA           | PAPUNAHUA | 
 | 52203 | COLON (GENOVA)  | COLÓN               | COLÓN |
@@ -26,7 +26,7 @@ Se corrigieron los errores detectados en la actualización que incluimos en SIVe
   * Se corrigieron tipos de 1092 centros poblados 
   * Se corrigieron nombres de 370 centros poblados que no cambiaron codificación para dejarlos como en el DIVIPOLA 2018  excepto los siguientes 57 que se dejaron diferentes para corregir errores evidentes o para facilitar identificación a usuarios en casos de cambios de nombre sustancial (dejando el nombre anterior entre paréntesis):
 
-|Código  	|Nombre DIVIPOLA 2018	|Nombre SIVeL 2.0b9|
+|Código  	| DIVIPOLA 2018	        | SIVeL 2.0b9      |
 |---------------|-----------------------|------------------|
 |05042002	|LAURELES	|LAURELES (GUASABRA)|
 |05129001	|EL CANO	|EL CAÑO|
