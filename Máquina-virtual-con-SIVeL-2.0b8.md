@@ -1,6 +1,9 @@
 * Sistema operativo: adJ/OpenBSD 6.4
   * Sólo tiene la cuenta de usuario `servidor` con clave `servidor`, la cual pertenece al grupo `wheel` (administradores) y está configurada para dar ordenes como administrador usando `doas`
 
+* Configuración de red: 
+  * `dhcp` configurado en `/etc/hostname.em0`
+
 * Escritorio gráfico:
   * `fluxbox`
 
@@ -25,3 +28,5 @@ createuser -h /var/www/var/run/postgresql -U postgres  -s nuevousuario
  * Ubicada en /var/www/htdocs/sivel2 
  * Configurada para usar e instalar gemas en /var/www/bundler/ruby/2.6
 
+Para que pueda ver en el navegador de su equipo anfitrion la aplicación corriendo se recomienda:
+- Configurar la tarjeta de red de VirtualBox en modo Adaptador puente
