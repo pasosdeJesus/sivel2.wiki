@@ -33,11 +33,11 @@ createuser -h /var/www/var/run/postgresql -U postgres  -s nuevousuario
  * Configurada para usar e instalar gemas en /var/www/bundler/ruby/2.6
 
 Para que pueda ver en el navegador de su equipo anfitrion la aplicación corriendo se recomienda:
-- Configurar la tarjeta de red de VirtualBox en modo `Adaptador puente` para que el sistema tome la configuración de su red interna (toma cambios de red  con `doas sh /etc/netstart`).  
-- Ver la IP de su red interna que le fue asignada con `ifconfig`
-- Si inica el servidor de desarrollo de SIVeL 2 con:
+* Configurar la tarjeta de red de VirtualBox en modo `Adaptador puente` para que el sistema tome la configuración de su red interna (toma cambios de red  con `doas sh /etc/netstart`).  
+* Ver la IP de su red interna que le fue asignada con `ifconfig`
+* Si inica el servidor de desarrollo de SIVeL 2 con:
 ```
 cd /var/www/htdocs/sivel2
 bin/rails s -p 3000 -b 0.0.0.0
 ```
-- Vea la aplicación corriendo  en el navegador de la máquina anfitrion remplazando por la IP en la red interna con un URL de la forma http://192.168.0.105:3000/sivel2/
+* Vea la aplicación corriendo  en el navegador de la máquina anfitrion remplazando por la IP en la red interna con un URL de la forma http://192.168.0.105:3000/sivel2/
