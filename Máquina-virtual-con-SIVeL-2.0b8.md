@@ -1,6 +1,6 @@
 Está disponible en http://adj.pasosdejesus.org/pub/AprendiendoDeJesus/adJ64-rubymin.vdi
 
-Se trata de un disco duro virtual de 2.3GB para VirtualBox o qemu, puede crearse una máquina virtual con una de estas herramientas con al menos 1G en RAM y 1 procesador.
+Se trata de un disco duro virtual de 2.3GB para VirtualBox (o qemu), puede crearse una máquina virtual con una de estas herramientas con al menos 1G en RAM y 1 procesador.
 
 * Sistema operativo: adJ/OpenBSD 6.4
   * Sólo tiene la cuenta de usuario `servidor` con clave `servidor`, la cual pertenece al grupo `wheel` (administradores) y está configurada para dar ordenes como administrador usando `doas`
