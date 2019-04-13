@@ -2,19 +2,19 @@ Está disponible en http://adj.pasosdejesus.org/pub/AprendiendoDeJesus/adJ64-rub
 
 Se trata de un disco duro virtual de 2.3GB para VirtualBox (o qemu), puede crearse una máquina virtual con una de estas herramientas con al menos 1G en RAM y 1 procesador.
 
-* Sistema operativo: adJ/OpenBSD 6.4
+* Sistema operativo: adJ/OpenBSD 6.4 https://github.com/pasosdeJesus/adJ
   * Sólo tiene la cuenta de usuario `servidor` con clave `servidor`, la cual pertenece al grupo `wheel` (administradores) y está configurada para dar ordenes como administrador usando `doas`
 
 * Configuración de red: 
   * `dhcp` configurado en `/etc/hostname.em0`
 
 * Escritorio gráfico:
-  * `fluxbox`
+  * `fluxbox` https://sourceforge.net/projects/fluxbox/files/
 
 * Terminal
-  * `xterm` que recomendamos usar con `tmux`
+  * `xterm` que recomendamos usar con `tmux` https://github.com/tmux/tmux
 
-* Base de datos: PostgreSQL 11.2
+* Base de datos: PostgreSQL 11.2 https://wiki.postgresql.org/wiki/Submitting_a_Patch
   * Tiene datos en `/var/postgresql/data` y conexión (socket) en `/var/www/var/run/postgresql`
   * El usuario PostgreSQL administrador es `postgres`, la clave del mismo está en el archivo `/var/postgresql/.pgpass` y para evitar que la pregunte en operaciones administrativas se recomienda hacerlas desde la cuenta de sistema operativo `_postgresql`. Por ejemplo para crear un usuario PostgreSQL:
     ```
@@ -24,7 +24,7 @@ Se trata de un disco duro virtual de 2.3GB para VirtualBox (o qemu), puede crear
   * Se ha creado el superusuario PostgreSQL `sipdes` con clave `sipdes`
   * Se ha creado la base de datos `sivel2gen_des` donde opera versión de desarrollo de SIVeL2
 
-* Lenguaje: ruby 2.6.1
+* Lenguaje: ruby 2.6.1 
 
 * Marco de desarrollo: Rails 5.2.3 
 
