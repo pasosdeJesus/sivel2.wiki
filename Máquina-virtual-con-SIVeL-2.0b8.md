@@ -26,7 +26,7 @@ Se trata de un disco duro virtual de 2.3GB para VirtualBox o qemu, puede crearse
 
 * Lenguaje: ruby 2.6.1
 
-* Marco: Rails 5.2.3 
+* Marco de desarrollo: Rails 5.2.3 
 
 * SIVeL2: Rama master de lo que será 2.0b9 clonada de 
   * Ubicada en /var/www/htdocs/sivel2 
