@@ -1,3 +1,7 @@
+Está disponible en http://adj.pasosdejesus.org/pub/AprendiendoDeJesus/adJ64-rubymin.vdi
+
+Se trata de un disco duro virtual de 2.3GB para VirtualBox o qemu, puede crearse una máquina virtual con una de estas herramientas con al menos 1G en RAM y 1 procesador.
+
 * Sistema operativo: adJ/OpenBSD 6.4
   * Sólo tiene la cuenta de usuario `servidor` con clave `servidor`, la cual pertenece al grupo `wheel` (administradores) y está configurada para dar ordenes como administrador usando `doas`
 
@@ -32,6 +36,8 @@ Para que pueda ver en el navegador de su equipo anfitrion la aplicación corrien
 - Configurar la tarjeta de red de VirtualBox en modo `Adaptador puente` para que el sistema tome la configuración de su red interna (toma cambios de red  con `doas sh /etc/netstart`).  
 - Ver la IP de su red interna que le fue asignada con `ifconfig`
 - Si inica el servidor de desarrollo de SIVeL 2 con:
+```
 cd /var/www/htdocs/sivel2
 bin/rails s -p 3000 -b 0.0.0.0
+```
 - Vea la aplicación corriendo  en el navegador de la máquina anfitrion remplazando por la IP en la red interna con un URL de la forma http://192.168.0.105:3000/sivel2/
