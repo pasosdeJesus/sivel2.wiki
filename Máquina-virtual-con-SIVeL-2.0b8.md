@@ -28,8 +28,8 @@ Se trata de un disco duro virtual de 2.3GB para VirtualBox (o qemu), puede crear
 
 * Marco de desarrollo: Rails 5.2.3 
 
-* SIVeL2: Rama master de lo que será 2.0b9 clonada de 
-  * Ubicada en /var/www/htdocs/sivel2 
+* SIVeL2: Rama master de lo que será 2.0b9 clonada de <https://github.com/pasosdeJesus/sivel2.git>
+  * Ubicada en `/var/www/htdocs/sivel2`
   * Configurada para usar e instalar gemas en /var/www/bundler/ruby/2.6
 
 Para que pueda ver en el navegador de su equipo anfitrion la aplicación corriendo se recomienda:
@@ -40,6 +40,6 @@ Para que pueda ver en el navegador de su equipo anfitrion la aplicación corrien
   cd /var/www/htdocs/sivel2
   bin/rails s -p 3000 -b 0.0.0.0
   ```
-* Vea la aplicación corriendo  en el navegador de la máquina anfitrion remplazando por la IP en la red interna con un URL de la forma http://192.168.0.105:3000/sivel2/
+* Vea la aplicación corriendo  en el navegador de la máquina anfitrion remplazando por la IP en la red interna con un URL de la forma <http://192.168.0.105:3000/sivel2/>
 
-Para desarrollar se recomienda emplear ssh para conectarse a la máquina virtual y poder copiar y pegar con facilidad así como transmitir información por scp.
+Para desarrollar se recomienda emplear `ssh` para conectarse a la máquina virtual y poder copiar y pegar con facilidad así como transmitir información por `scp`.
