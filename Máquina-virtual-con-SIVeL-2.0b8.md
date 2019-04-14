@@ -67,6 +67,6 @@ Dado que 2.3 es muy poco espacio, a continuación presentamos como puede increme
  * Agregue una particion de intercambio al final con a b. Deje los valores por omision.
 * guarde con w y Retorno, salga con q y Retorno.
 * Expanda el sistema de archivos con growfs /dev/wd0a
-* Reinicie con reboot, al arrancar ya debe contar con los 15G.
+* Reinicie con reboot, al arrancar ya debe contar con 14G como verá con df -h
 
 
