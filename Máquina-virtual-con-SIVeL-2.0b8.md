@@ -45,3 +45,27 @@ Para que pueda ver en el navegador de su equipo anfitrión la aplicación corrie
 Para desarrollar se recomienda emplear `ssh` para conectarse a la máquina virtual y poder copiar y pegar con facilidad así como transmitir información por `scp`.
 
 ----
+
+
+# Ampliar disco duro
+
+Dado que 2.3 es muy poco espacio, a continuación presentamos como puede incrementar el tamaño del disco virtual a partir de instrucciones de https://www.techrepublic.com/article/how-to-resize-a-virtualbox-vm-from-the-command-line/:
+
+* Detenga la máquina virtual
+* Amplie el tamaño del disco duro virtual. Desde la terminal en la carpeta donde la descargó ejecute:
+ VBoxManage modifyhd adJ64-rubymin.vdi --resize 15000
+* Amplie el tamaño del sistema de archivos. 
+  * Arranque la máquina virtual y en el aviso boot> ingrese a un kernel que permite instalar/actualizar/redimensionar con boot bsd.rd
+  * En el aviso (I)nstall, (U)pgrade, (A)utoinstall or (S)hell.  Presione s y retorno.
+  * Aumente el tamaño de la partición donde está el sistema con:  fdisk -e /dev/rwd0c
+    La geometria antes de aumentarlo era 645/128/63 después del cambio a 15000 la reporta en 3809/128/63.  Edite la partición 3 con e 3, como partion id mantenga A6, edite en modo CHS, deje los valores iniciales iguales, deje en los máximos posibles los valores finales.
+  * Guarde cambios y salga con w y q
+  * Edite subparticiones con disklabel -E /dev/rwd0c
+  * Como la subparticion a esta al comienzo, borre la particion area de intercambio d b
+  * Cambie fronteras manejadas por disklabel con b, deje el mismo sector inicial, pero como sector final ponga * para que use todo el disco. Guarde conw.
+  * Cambie el tamaño de la partición a con c a.  Ponga suficientes sectores de los disponibles dejando solo unos cuantos para area de intercambio, por ejemplo 30000000 para que para intercambio queden 719936
+ * Agregue una particion de intercambio al final con a b. Deje los valores por omision.
+* guarde con w y Retorno, salga con q y Retorno.
+* Expanda el sistema de archivos con growfs /dev/wd0a
+
+
