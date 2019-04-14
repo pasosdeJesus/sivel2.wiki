@@ -3,7 +3,7 @@ Está disponible en http://adj.pasosdejesus.org/pub/AprendiendoDeJesus/adJ64-rub
 Se trata de un disco duro virtual de 2.3GB para VirtualBox (o qemu), puede crearse una máquina virtual con una de estas herramientas con al menos 1G en RAM y 1 procesador.
 
 * Sistema operativo: adJ/OpenBSD 6.4 ver operacíon básica en http://pasosdejesus.github.io/basico_adJ/
-  * Sólo tiene la cuenta de usuario `servidor` con clave `servidor`, la cual pertenece al grupo `wheel` (administradores) y está configurada para dar ordenes como administrador usando `doas`
+  * Sólo tiene la cu enta de usuario `servidor` con clave `servidor`, la cual pertenece al grupo `wheel` (administradores) y está configurada para dar ordenes como administrador usando `doas`
 
 * Configuración de red: 
   * `dhcp` configurado en `/etc/hostname.em0`
@@ -67,5 +67,6 @@ Dado que 2.3 es muy poco espacio, a continuación presentamos como puede increme
  * Agregue una particion de intercambio al final con a b. Deje los valores por omision.
 * guarde con w y Retorno, salga con q y Retorno.
 * Expanda el sistema de archivos con growfs /dev/wd0a
+* Reinicie con reboot, al arrancar ya debe contar con los 15G.
 
 
