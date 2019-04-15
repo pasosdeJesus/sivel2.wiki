@@ -59,11 +59,7 @@ Dado que 2.3 es muy poco espacio, a continuación presentamos como puede increme
 * Amplie el tamaño del sistema de archivos. 
   * Arranque la máquina virtual y en el aviso `boot>` ingrese a un kernel que permite instalar/actualizar/redimensionar con `boot bsd.rd`
   * Este kernel presentará el aviso `(I)nstall, (U)pgrade, (A)utoinstall or (S)hell`.  Presione `s` y Retorno.
-  * Aumente el tamaño de la partición donde está el sistema con:  
-  ```
-  fdisk -e /dev/rwd0c
-  ```
-        La geometria antes de aumentarlo era 645/128/63  (cilindros/cabezas por cilindro/sectores de 512 bytes por cabeza) después del cambio a 15000G  reportará 3809/128/63.  
+  * Aumente el tamaño de la partición donde está el sistema con `fdisk -e /dev/rwd0c`. La geometria antes de aumentarlo era 645/128/63  (cilindros/cabezas por cilindro/sectores de 512 bytes por cabeza) después del cambio a 15000G  reportará 3809/128/63.  
       * Edite la partición 3 con `e 3`, 
       * como `partion id` mantenga `A6`, 
       * edite en modo CHS, deje los valores iniciales iguales, deje en los máximos posibles los valores finales.
