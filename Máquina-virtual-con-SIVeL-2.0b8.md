@@ -53,15 +53,20 @@ Dado que 2.3 es muy poco espacio, a continuación presentamos como puede increme
 
 * Detenga la máquina virtual
 * Amplie el tamaño del disco duro virtual. Desde la terminal en la carpeta donde la descargó ejecute:
- VBoxManage modifyhd adJ64-rubymin.vdi --resize 15000
+  ```
+  VBoxManage modifyhd adJ64-rubymin.vdi --resize 15000
+  ```
 * Amplie el tamaño del sistema de archivos. 
-  * Arranque la máquina virtual y en el aviso boot> ingrese a un kernel que permite instalar/actualizar/redimensionar con boot bsd.rd
-  * En el aviso (I)nstall, (U)pgrade, (A)utoinstall or (S)hell.  Presione s y retorno.
-  * Aumente el tamaño de la partición donde está el sistema con:  fdisk -e /dev/rwd0c
-    La geometria antes de aumentarlo era 645/128/63 después del cambio a 15000 la reporta en 3809/128/63.  Edite la partición 3 con e 3, como partion id mantenga A6, edite en modo CHS, deje los valores iniciales iguales, deje en los máximos posibles los valores finales.
-  * Guarde cambios y salga con w y q
-  * Edite subparticiones con disklabel -E /dev/rwd0c
-  * Como la subparticion a esta al comienzo, borre la particion area de intercambio d b
+  * Arranque la máquina virtual y en el aviso `boot>` ingrese a un kernel que permite instalar/actualizar/redimensionar con `boot bsd.rd`
+  * Este kernel presentará el aviso `(I)nstall, (U)pgrade, (A)utoinstall or (S)hell`.  Presione `s` y Retorno.
+  * Aumente el tamaño de la partición donde está el sistema con:  
+  ```
+  fdisk -e /dev/rwd0c
+  ```
+  La geometria antes de aumentarlo era 645/128/63  (cilindros/cabezas por cilindro/sectores de 512 bytes por cabeza) después del cambio a 15000G  reportará 3809/128/63.  Edite la partición 3 con `e 3`, como `partion id` mantenga `A6`, edite en modo CHS, deje los valores iniciales iguales, deje en los máximos posibles los valores finales.
+  * Guarde cambios y salga con `w` y después con `q`
+  * Edite subparticiones OpenBSD con `disklabel -E /dev/rwd0c`
+  * Como la subpartición a esta al comienzo, borre la partición area de intercambio `d b`
   * Cambie fronteras manejadas por disklabel con b, deje el mismo sector inicial, pero como sector final ponga * para que use todo el disco. Guarde conw.
   * Cambie el tamaño de la partición a con c a.  Ponga suficientes sectores de los disponibles dejando solo unos cuantos para area de intercambio, por ejemplo 30000000 para que para intercambio queden 719936
  * Agregue una particion de intercambio al final con a b. Deje los valores por omision.
