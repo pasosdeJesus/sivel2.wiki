@@ -68,7 +68,7 @@ Dado que 2.3 es muy poco espacio, a continuación presentamos como puede increme
     * Como la subpartición a esta al comienzo, borre la partición area de intercambio `d b`
     * Cambie fronteras manejadas por disklabel con b, deje el mismo sector inicial, pero como sector final ponga * para que use todo el disco. Guarde conw.
     * Cambie el tamaño de la partición a con c a.  Ponga suficientes sectores de los disponibles dejando solo unos cuantos para area de intercambio, por ejemplo 30000000 para que para intercambio queden 719936
-   * Agregue una particion de intercambio al final con a b. Deje los valores por omision.
+    * Agregue una particion de intercambio al final con a b. Deje los valores por omision.
     * guarde con w y Retorno, salga con q y Retorno.
   * Expanda el sistema de archivos con 
     ```
