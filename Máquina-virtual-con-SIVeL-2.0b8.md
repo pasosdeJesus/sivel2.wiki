@@ -32,7 +32,7 @@ Puede crear una máquina virtual con VirtualBox (o qemu) con al menos 1G en RAM 
 
 * SIVeL2: Rama master de lo que será 2.0b9 clonada de <https://github.com/pasosdeJesus/sivel2.git> 
   * Ubicada en `/var/www/htdocs/sivel2`
-  * Configurada para usar e instalar gemas en /var/www/bundler/ruby/2.6
+  * Configurada para usar e instalar gemas en `/var/www/bundler/ruby/2.6`
 
 Para que pueda ver en el navegador de su equipo anfitrión la aplicación corriendo se recomienda:
 * Configurar la tarjeta de red de VirtualBox en modo `Adaptador puente` para que el sistema tome la configuración de su red interna (toma cambios de red  con `doas sh /etc/netstart`).  
