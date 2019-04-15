@@ -1,6 +1,8 @@
-Está disponible en http://adj.pasosdejesus.org/pub/AprendiendoDeJesus/adJ64-rubymin.vdi
+Un disco duro virtual de 2.3GB para Virtual (o qemu) está disponible en http://adj.pasosdejesus.org/pub/AprendiendoDeJesus/adJ64-rubymin.vdi
 
-Se trata de un disco duro virtual de 2.3GB para VirtualBox (o qemu), puede crearse una máquina virtual con una de estas herramientas con al menos 1G en RAM y 1 procesador.
+Puede crear una máquina virtual con VirtualBox (o qemu) con al menos 1G en RAM y 1 procesador y ese disco para lograr lanzar sivel2 en modo desarrollo.
+
+# Detalles del contenido del disco duro virtual 
 
 * Sistema operativo: adJ/OpenBSD 6.4 ver operacíon básica en http://pasosdejesus.github.io/basico_adJ/
   * Sólo tiene la cu enta de usuario `servidor` con clave `servidor`, la cual pertenece al grupo `wheel` (administradores) y está configurada para dar ordenes como administrador usando `doas`
@@ -44,9 +46,6 @@ Para que pueda ver en el navegador de su equipo anfitrión la aplicación corrie
 
 Para desarrollar se recomienda emplear `ssh` para conectarse a la máquina virtual y poder copiar y pegar con facilidad así como transmitir información por `scp`.
 
-----
-
-
 # Ampliar disco duro
 
 Dado que un disco de 2.3G es apenas suficiente para permitir lo descrito aquí, para operar más, necesitará un disco duro más grande. A continuación presentamos como puede incrementar el tamaño del disco virtual a partir de instrucciones de https://www.techrepublic.com/article/how-to-resize-a-virtualbox-vm-from-the-command-line/:
@@ -78,4 +77,4 @@ Dado que un disco de 2.3G es apenas suficiente para permitir lo descrito aquí, 
     ```
   * Reinicie con `reboot`, al arrancar ya debe contar con 14G como verá con `df -h`
 
-
+Otra opción es que descargue el disco ampliado (que es un vdi dinámico por lo que la descarga es de sólo 2.6GB) de: https://doc-04-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/ne9vemmbdjbcpsi6r5u5h24cqk409be8/1555286400000/15916325142022759922/*/1mZXdZWXs5xKfndWdKtS78r1JQCGON-0x?e=download  o 
