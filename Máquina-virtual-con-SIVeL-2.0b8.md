@@ -1,4 +1,4 @@
-Un disco duro virtual de 2.3GB para Virtual (o qemu) está disponible en http://adj.pasosdejesus.org/pub/AprendiendoDeJesus/adJ64-rubymin.vdi
+Un disco duro virtual de 2.3GB para VirtualBox (o qemu) está disponible en http://adj.pasosdejesus.org/pub/AprendiendoDeJesus/adJ64-rubymin.vdi
 
 Puede crear una máquina virtual con VirtualBox (o qemu) con al menos 1G en RAM y 1 procesador y ese disco para lograr lanzar sivel2 en modo desarrollo.
 
