@@ -77,4 +77,4 @@ Dado que un disco de 2.3G es apenas suficiente para permitir lo descrito aquí, 
     ```
   * Reinicie con `reboot`, al arrancar ya debe contar con 14G como verá con `df -h`
 
-Otra opción es que descargue el disco ampliado (que es un vdi dinámico por lo que la descarga es de sólo 2.6GB) de: https://doc-04-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/ne9vemmbdjbcpsi6r5u5h24cqk409be8/1555286400000/15916325142022759922/*/1mZXdZWXs5xKfndWdKtS78r1JQCGON-0x?e=download  o 
+Otra opción es que descargue el disco ampliado (que es un vdi dinámico por lo que la descarga es de sólo 2.6GB) de <http://adj.pasosdejesus.org/pub/AprendiendoDeJesus/adJ64-rubymin-15G.vdi>
