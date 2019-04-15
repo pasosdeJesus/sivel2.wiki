@@ -68,14 +68,16 @@ Dado que 2.3 es muy poco espacio, a continuación presentamos como puede increme
     * como `partion id` mantenga `A6`, 
     * edite en modo CHS, deje los valores iniciales iguales, deje en los máximos posibles los valores finales.
     * Guarde cambios y salga con `w` y después con `q`
-
   * Edite subparticiones OpenBSD con `disklabel -E /dev/rwd0c`
-  * Como la subpartición a esta al comienzo, borre la partición area de intercambio `d b`
-  * Cambie fronteras manejadas por disklabel con b, deje el mismo sector inicial, pero como sector final ponga * para que use todo el disco. Guarde conw.
-  * Cambie el tamaño de la partición a con c a.  Ponga suficientes sectores de los disponibles dejando solo unos cuantos para area de intercambio, por ejemplo 30000000 para que para intercambio queden 719936
- * Agregue una particion de intercambio al final con a b. Deje los valores por omision.
-* guarde con w y Retorno, salga con q y Retorno.
-* Expanda el sistema de archivos con growfs /dev/wd0a
-* Reinicie con reboot, al arrancar ya debe contar con 14G como verá con df -h
+    * Como la subpartición a esta al comienzo, borre la partición area de intercambio `d b`
+    * Cambie fronteras manejadas por disklabel con b, deje el mismo sector inicial, pero como sector final ponga * para que use todo el disco. Guarde conw.
+    * Cambie el tamaño de la partición a con c a.  Ponga suficientes sectores de los disponibles dejando solo unos cuantos para area de intercambio, por ejemplo 30000000 para que para intercambio queden 719936
+   * Agregue una particion de intercambio al final con a b. Deje los valores por omision.
+    * guarde con w y Retorno, salga con q y Retorno.
+  * Expanda el sistema de archivos con 
+    ```
+    growfs /dev/wd0a
+    ```
+  * Reinicie con `reboot`, al arrancar ya debe contar con 14G como verá con `df -h`
 
 
