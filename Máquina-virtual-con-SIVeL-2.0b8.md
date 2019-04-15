@@ -51,7 +51,7 @@ Para desarrollar se recomienda emplear `ssh` para conectarse a la máquina virtu
 Dado que un disco de 2.3G es apenas suficiente para permitir lo descrito aquí, para realizar más operaciones, necesitará un disco duro más grande. A continuación presentamos como puede incrementar el tamaño del disco virtual a partir de instrucciones de https://www.techrepublic.com/article/how-to-resize-a-virtualbox-vm-from-the-command-line/:
 
 * Detenga la máquina virtual
-* Amplie el tamaño del disco duro virtual. Desde la terminal en la carpeta donde la descargó ejecute:
+* Amplie el tamaño del disco duro virtual. Desde la terminal en la carpeta donde VirtualBox lo usa ejecute:
   ```
   VBoxManage modifyhd adJ64-rubymin.vdi --resize 15000
   ```
