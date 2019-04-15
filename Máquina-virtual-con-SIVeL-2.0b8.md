@@ -5,7 +5,7 @@ Puede crear una máquina virtual con VirtualBox (o qemu) con al menos 1G en RAM 
 # Detalles del contenido del disco duro virtual 
 
 * Sistema operativo: adJ/OpenBSD 6.4 ver operacíon básica en http://pasosdejesus.github.io/basico_adJ/
-  * Sólo tiene la cu enta de usuario `servidor` con clave `servidor`, la cual pertenece al grupo `wheel` (administradores) y está configurada para dar ordenes como administrador usando `doas`
+  * Sólo tiene la cuenta de usuario `servidor` con clave `servidor`, la cual pertenece al grupo `wheel` (administradores) y está configurada para dar ordenes como administrador usando `doas`
 
 * Configuración de red: 
   * `dhcp` configurado en `/etc/hostname.em0`
