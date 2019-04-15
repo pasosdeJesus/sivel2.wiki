@@ -63,11 +63,11 @@ Dado que 2.3 es muy poco espacio, a continuación presentamos como puede increme
   ```
   fdisk -e /dev/rwd0c
   ```
-     La geometria antes de aumentarlo era 645/128/63  (cilindros/cabezas por cilindro/sectores de 512 bytes por cabeza) después del cambio a 15000G  reportará 3809/128/63.  
-    * Edite la partición 3 con `e 3`, 
-    * como `partion id` mantenga `A6`, 
-    * edite en modo CHS, deje los valores iniciales iguales, deje en los máximos posibles los valores finales.
-    * Guarde cambios y salga con `w` y después con `q`
+        La geometria antes de aumentarlo era 645/128/63  (cilindros/cabezas por cilindro/sectores de 512 bytes por cabeza) después del cambio a 15000G  reportará 3809/128/63.  
+      * Edite la partición 3 con `e 3`, 
+      * como `partion id` mantenga `A6`, 
+      * edite en modo CHS, deje los valores iniciales iguales, deje en los máximos posibles los valores finales.
+      * Guarde cambios y salga con `w` y después con `q`
   * Edite subparticiones OpenBSD con `disklabel -E /dev/rwd0c`
     * Como la subpartición a esta al comienzo, borre la partición area de intercambio `d b`
     * Cambie fronteras manejadas por disklabel con b, deje el mismo sector inicial, pero como sector final ponga * para que use todo el disco. Guarde conw.
