@@ -26,7 +26,7 @@ Puede crear una máquina virtual con VirtualBox (o qemu) con al menos 1G en RAM 
   * Se ha creado el superusuario PostgreSQL `sipdes` con clave `sipdes`
   * Se ha creado la base de datos `sivel2gen_des` donde opera versión de desarrollo de SIVeL2
 
-* Lenguaje: ruby 2.6.1 ver como se configuró en <http://pasosdejesus.github.io/usuario_adJ/conf-programas.html#ruby>
+* Lenguaje: ruby 2.6.1 configurado de acuerdo a <http://pasosdejesus.github.io/usuario_adJ/conf-programas.html#ruby>
 
 * Marco de desarrollo: Rails 5.2.3   Ver su documentación en https://guides.rubyonrails.org/
 
