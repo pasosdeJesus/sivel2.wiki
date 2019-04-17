@@ -1,4 +1,4 @@
-#Arquitectura de SIVeL 2
+# Arquitectura de SIVeL 2
 
 SIVeL2 opera sobre 3 motores que proveen cada uno parte de la base de datos y parte de la funcionalidad al lado del servidor (modelos y controladores) y al lado del cliente (vistas, estilos y javascript):
 
