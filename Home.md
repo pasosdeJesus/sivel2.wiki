@@ -6,6 +6,6 @@ SIVeL2 opera sobre 3 motores que proveen cada uno parte de la base de datos y pa
     sip   heb412_gen   sivel2_gen
 
 * sip ofrece el marco general al lado del servidor y al lado del cliente:
-  * Documentación: https://github.com/pasosdeJesus/sip/wiki
+  * Documentación: https://github.com/pasosdeJesus/sip/blob/master/doc/README.md
 * heb412_gen ofrece nube genérica (visible desde menú Documentos->Nube) y facilidades para exportar a plantillas de hoja de cálculo o de documentos
 * sivel2_gen ofrece manejo de casos, tablas básicas particulares para casos, validaciones y conteos
