@@ -22,6 +22,4 @@ SIVeL2 opera sobre 3 motores que proveen cada uno parte de la base de datos y pa
 Como se explica en <https://guides.rubyonrails.org/engines.html> en Ruby
 un motor es parte de una aplicación que proporciona funcionalidad
 a las aplicaciones que lo usen.
-Una aplicación de Rails es en realidad solo un motor "supercargado", con la
-clase  `Rails::Application` heredando gran parte de su comportamiento de
-`Rails::Engine`.
+
