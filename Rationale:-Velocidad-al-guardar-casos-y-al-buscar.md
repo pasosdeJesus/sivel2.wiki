@@ -1,1 +1,0 @@
-Hasta la versión b10 se ha dejado 
