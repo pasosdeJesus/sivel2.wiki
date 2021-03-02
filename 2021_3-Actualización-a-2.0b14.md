@@ -22,3 +22,7 @@ ${EDITOR} .env
 ```
 bin/migra
 ```
+Si ve errores puede ser mejor que ejecute antes:
+doas gem install bundler
+bundle update
+Si el procedimiento anterior presenta error con los motores `sip`, `mr519_gen`, `heb412_gen` y `sivel2_gen`, pueden deberse al cambio de la rama `master` por la rama `main` y suelen resolverse eliminando los directorios cache empleados por `bundler` que aparecen en el mensaje de error.  
