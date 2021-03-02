@@ -16,6 +16,7 @@ git pull
 cp .env.plantilla .env
 ${EDITOR} .env
 ```
+* Si estás desplegando en modo producción edita el archivo de arranque (digamos `/etc/rc.d/sivel2`) y quita las variables de ambiente (que ahora se pasan desde `bin/u.sh`) y deja solamente `DIRAP` y `SECRET_KEY_BASE`.
 * Ejecuta migraciones y otros procedimiento de actualización (incluyendo reiniciar):
 ```
 bin/migra
