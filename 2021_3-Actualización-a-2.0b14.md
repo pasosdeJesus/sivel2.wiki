@@ -1,5 +1,5 @@
 
-* Saque copia poor lo menos de los archivos `config/database.yml` y `config/initializers/sip.rb` (aunque se sugiere también que saque copia de `config/application.rb` y `config/initializers/punto_montaje.rb`):
+* Saque copia por lo menos de los archivos `config/database.yml` y `config/initializers/sip.rb` (aunque se sugiere también que saque copia de `config/application.rb` y `config/initializers/punto_montaje.rb`):
 ```
 cp config/database.yml config/initializers/sip.rb tmp
 ```
