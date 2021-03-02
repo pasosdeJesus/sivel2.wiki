@@ -4,7 +4,11 @@
 cp config/database.yml config/initializers/sip.rb tmp
 ```
 * Si está actualizando de github renombre la rama `master` por la rama `main`:
+```
 git checkout master
 git branch -m master main
 git fetch origin
 git branch -u origin/main main
+git pull
+```
+* Copie el archivo `.env.plantilla` en `.env` y editelo para establecer las variables de configuración.  Los valores por poner puede obtenerlos de las copias que hizo.
