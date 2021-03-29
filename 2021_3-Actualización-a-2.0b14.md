@@ -2,7 +2,7 @@
 * Instala globalmente la gema `dotenv`:  `doas gem install dotenv`
 * Saca copia por lo menos de los archivos `config/database.yml` y `config/initializers/sip.rb` (aunque se sugiere también que saques copia de `config/application.rb` y `config/initializers/punto_montaje.rb`):
 ```
-cp config/database.yml config/initializers/sip.rb tmp
+cp config/{database.yml,application.rb,initializers/sip.rb,initializers/punto_montaje.rb} tmp
 ```
 * Si clonaste el repositorio de github renombra la rama `master` por la rama `main`:
 ```
