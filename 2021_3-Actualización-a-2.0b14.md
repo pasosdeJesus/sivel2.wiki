@@ -11,6 +11,7 @@ git checkout master
 git branch -m master main
 git fetch origin
 git branch -u origin/main main
+git remote set-head origin -a
 git pull
 ```
 * Copia el archivo `.env.plantilla` en `.env` y editalo para establecer las variables de configuración.  Los valores por poner puedes obtenerlos de las copias que hiciste.
