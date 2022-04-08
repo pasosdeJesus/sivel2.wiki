@@ -1,25 +1,18 @@
-# Arquitectura de SIVeL 2
+SIVeL2 es una aplicación web de fuentes abiertas y segura para manejar casos de violencia política y desaparición.  Su desarrollo es liderado por el colectivo Pasos de Jesús.
 
-SIVeL2 opera sobre 4 motores que proveen cada uno parte de la base de datos y parte de la funcionalidad al lado del servidor (modelos y controladores) y al lado del cliente (vistas, estilos y javascript):
+Es empleado o incluido en sistemas de información de varias organizaciones que documentan casos de violencia socio política como las de la Red de Bancos de Datos, el Banco de Datos del CINEP/PPP, JRS-Colombia, ASOM, ANZORC, CODACOP.
 
-    sivel2
-    | |  |-----------------|
-    | |                    |
-    | |---heb412_gen   sivel2_gen   
-    |         |            |
-    |      mr519_gen       |
-    |         |            |
-    |-------| | |----------- 
-             sip   
+Te invitamos a ver el manual de usuario en: <https://docs.google.com/document/d/1xr1vtkfpWdpM_VrEbHacm44NiMPCzAIcRUS1ENoBrQU/edit?usp=sharing>
 
-* sip ofrece el marco general al lado del servidor y al lado del cliente:
-  * Documentación: https://github.com/pasosdeJesus/sip/blob/master/doc/README.md
-* mr519_gen ofrece formularios
-* heb412_gen ofrece nube genérica (visible desde menú Documentos->Nube) y facilidades para exportar a plantillas de hoja de cálculo o de documentos
-* sivel2_gen ofrece manejo de casos, tablas básicas particulares para casos, validaciones y conteos
+Puedes interactuar con una instalación de demostración en:
+<https://defensor.info/sivel2>
 
+Si quieres discutir requerimienots para SIVeL2 emplea <https://github.com/pasosdeJesus/sivel2/discussions>
 
-Como se explica en <https://guides.rubyonrails.org/engines.html> en Ruby
-un motor es parte de una aplicación que proporciona funcionalidad
-a las aplicaciones que lo usen.
+Si quieres votar para que se implementen más rápido unos requerimientos te invitamos a suscribirte y votar en <https://cifrasdelconflicto.org>
+
+Si quieres ayudar a desarrollar la versión de fuentes abiertas te recomendamos el repositorio <https://github.com/pasosdeJesus/sivel2_gen>
+
+Si necesitas una instancia de SIVeL2 para tu organización, o necesitas un sistema de informacíon o incluir SIVeL2 en el sistema de información de tu organización puedes ver <https://defensor.info>.
+
 
