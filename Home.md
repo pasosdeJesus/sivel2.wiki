@@ -11,6 +11,8 @@ Si quieres discutir requerimienots para SIVeL2 te invitamos a <https://github.co
 
 Si quieres votar para que se implemente el requerimiento que necesitas más rápido te invitamos a suscribirte y votar en <https://cifrasdelconflicto.org>
 
+Si quieres desplegar tu propia instalación de SIVeL2 te invitamos a consultar <https://github.com/pasosdeJesus/sivel2/blob/main/README.md> 
+
 Si quieres ayudar a mejorar la versión de fuentes abiertas te recomendamos el repositorio <https://github.com/pasosdeJesus/sivel2_gen>.  Desde Pasos de Jesús estaremos atentos a quienes hagan aportes para
 proponerles oportunidades labores cuando haya la oportunidad.
 
