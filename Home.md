@@ -7,9 +7,9 @@ Te invitamos a ver el manual de usuario en: <https://docs.google.com/document/d/
 Puedes interactuar con una instalación de demostración en:
 <https://defensor.info/sivel2>
 
-Si necesitas una instancia de SIVeL2 para tu organización no gubernamental, o necesitas un sistema de informacíon o incluir SIVeL2 en el sistema de información de tu organización por favor revisa <https://defensor.info>.
+Si necesitas una instancia de SIVeL2 para tu organización no gubernamental, o necesitas un sistema de información o incluir SIVeL2 en el sistema de información de tu organización por favor revisa <https://defensor.info>.
 
-Si quieres discutir requerimienots para SIVeL2 te invitamos a <https://github.com/pasosdeJesus/sivel2/discussions>
+Si quieres discutir requerimientos para SIVeL2 te invitamos a <https://github.com/pasosdeJesus/sivel2/discussions>
 
 Si quieres votar para que se implemente el requerimiento que necesitas más rápido te invitamos a suscribirte y votar en <https://cifrasdelconflicto.org>
 
