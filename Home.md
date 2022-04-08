@@ -2,4 +2,4 @@ SIVeL2 es una aplicación web para manejar casos de violencia política y desapa
 
 Vea más sobre esta aplicación en: https://github.com/pasosdeJesus/sivel2/blob/main/README.md
 
-Aquí encontrará documentación dirigida a administradores que han desplegado y puesto en producción una instancia de SIVeL2.
+Aquí encontrará documentación dirigida a administradores que han desplegado y puesto en producción una instancia de SIVeL2, puede también consultar el [soporte comunitario](https://github.com/pasosdeJesus/sivel2/discussions) o bien considerar un soporte pago por parte de los desarrolladores de este sistema escribiendo a <info@pasosdeJesus.org>
